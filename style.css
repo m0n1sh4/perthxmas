@@ -1,0 +1,44 @@
+body{
+	background-color:powderblue;
+	background-image: url("winterbg.jpg");
+}
+h1, h3{
+	color:white;
+	background-color:crimson;
+}
+h2{
+	color:crimson;
+}
+a {
+  color: crimson;
+  font-size: 18px;
+}
+a:hover {
+  color: white;
+}
+all text{
+	font-family:Arial
+	text-align:left
+}
+
+.top{
+	background-color: crimson;
+}
+.bottom{
+	background-color: mediumturquoise;
+}
+h1 {
+  font-family: "Rubik Gemstones", system-ui;
+  font-weight: 400;
+  font-style: normal;
+}
+
+body {
+  font-family: "Edu NSW ACT Cursive", cursive;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+}
+
+
+
